@@ -45,16 +45,6 @@ An importable module. `get_hardware_choice(max_options, prompt_text)` returns th
 
 The two examples use it: `examples/poke.py` (a turn-based Pokemon battle) and `examples/tictactoe.py` (two-player tic-tac-toe).
 
----
-
-## Latency
-
-**Not yet measured.** An earlier version of this README claimed under 50 ms from gesture to key press. That number was a target, not a measurement, and the AutoHotkey driver cannot meet it by design: it waits 150 ms in a zone before sending a key, on top of the averaging delay.
-
-A measurement study is in progress (Thanksgiving break 2026). It will break the delay into stages (sensor and filter, serial transport, PC-side decision, OS) using a 240 fps camera and timestamps, and results will go in `LATENCY.md`.
-
----
-
 ## Hardware
 
 | Part | Notes |
