@@ -118,6 +118,7 @@ handcast/
 │   ├── poke.py               # Pokemon battle using hardware input
 │   └── tictactoe.py          # Tic-tac-toe using hardware input
 └── README.md
+└── .gitignore                # To ensure __pycache__/ is not committed
 ```
 
 ## Tech stack
